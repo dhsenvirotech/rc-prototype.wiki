@@ -19,3 +19,5 @@
         3. If your laptop won't connect to the Pi (some won't resolve these hostnames), use the other option
     2. Option 2
         1. Phone hotspots will typically not support the static IP address you've assigned to the Pi. Connect the Pi to a monitor and keyboard and find the IP address it's been given with `ifconfig`
+
+Alternatively you could also host a hotspot from your computer if it has that feature (I know windows 10 does) and follow similar procedures. Windows 10 will also show you the IP addresses of devices connected to its hotspot which makes it easy.
