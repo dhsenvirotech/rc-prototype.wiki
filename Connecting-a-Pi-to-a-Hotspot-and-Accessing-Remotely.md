@@ -9,7 +9,7 @@
         1. Remove the Pi's SD card and place it in your computer.
         2. Create a new file titled wpa_supplicant.conf and copy the contents of [this gist](https://gist.github.com/js0mmer/6b2e9380423d469993ca33ce5582b1aa).
         3. Fill in the name and password of your hotspot
-        4. Save and put the SD card back into the Pi. Upon boot it should connect to the hotspot.
+        4. Save and put the SD card back into the Pi. Upon boot it should connect to the hotspot. Verify by checking how many devices are connected on your phone.
 3. Connect your computer to your phone's hotspot.
 4. Obtain the Pi's hostname or IP address. If you are able to find the IP address of the Pi on your phone, do that, otherwise:
     1. Option 1
